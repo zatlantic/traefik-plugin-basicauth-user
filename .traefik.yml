@@ -1,6 +1,6 @@
 displayName: Basic Auth Username Extractor
 type: middleware
-import: github.com/haufe-group/traefik-plugin-basicauth-user
+import: github.com/zatlantic/traefik-plugin-basicauth-user
 summary: Extracts username from Authorization Basic header and sets it as a request header for access log visibility.
 testData:
   HeaderName: "BasicAuthUsername"

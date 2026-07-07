@@ -1,3 +1,3 @@
-module github.com/haufe-group/traefik-plugin-basicauth-user
+module github.com/zatlantic/traefik-plugin-basicauth-user
 
 go 1.22
